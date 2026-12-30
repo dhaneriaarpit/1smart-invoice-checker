@@ -1,0 +1,101 @@
+vendor,item,price,start_date,label
+Apex Packaging,Carton Box,395,2026-01-02,agreed
+Apex Packaging,Bubble Wrap,231,2026-01-03,agreed
+Apex Packaging,Carton Box,356,2026-02-07,rejected
+Apex Packaging,Bubble Wrap,245,2026-03-07,discussed
+Apex Packaging,Carton Box,419,2026-04-06,agreed
+Apex Packaging,Bubble Wrap,203,2026-04-22,agreed
+Apex Packaging,Carton Box,444,2026-05-25,rejected
+Apex Packaging,Bubble Wrap,183,2026-06-11,discussed
+Apex Packaging,Carton Box,369,2026-07-08,rejected
+Apex Packaging,Bubble Wrap,215,2026-08-02,discussed
+Bright Stationers,Copier Paper,229,2026-01-02,agreed
+Bright Stationers,Marker Pen,347,2026-01-03,agreed
+Bright Stationers,Copier Paper,252,2026-02-08,agreed
+Bright Stationers,Marker Pen,312,2026-02-28,agreed
+Bright Stationers,Copier Paper,222,2026-03-30,agreed
+Bright Stationers,Marker Pen,343,2026-04-24,agreed
+Bright Stationers,Copier Paper,244,2026-05-26,discussed
+Bright Stationers,Marker Pen,319,2026-06-06,discussed
+Bright Stationers,Copier Paper,244,2026-07-07,rejected
+Bright Stationers,Marker Pen,319,2026-08-07,agreed
+Coastal Chemicals,Floor Cleaner,116,2026-01-02,agreed
+Coastal Chemicals,Hand Wash,101,2026-01-03,agreed
+Coastal Chemicals,Floor Cleaner,108,2026-02-08,rejected
+Coastal Chemicals,Hand Wash,107,2026-03-02,agreed
+Coastal Chemicals,Floor Cleaner,104,2026-03-24,rejected
+Coastal Chemicals,Hand Wash,100,2026-04-21,rejected
+Coastal Chemicals,Floor Cleaner,102,2026-05-15,rejected
+Coastal Chemicals,Hand Wash,91,2026-06-12,rejected
+Coastal Chemicals,Floor Cleaner,102,2026-07-04,rejected
+Coastal Chemicals,Hand Wash,96,2026-08-03,rejected
+Delta Hardware,Steel Bolt,177,2026-01-02,agreed
+Delta Hardware,Hinge,281,2026-01-03,agreed
+Delta Hardware,Steel Bolt,159,2026-02-03,discussed
+Delta Hardware,Hinge,261,2026-03-09,rejected
+Delta Hardware,Steel Bolt,159,2026-03-29,rejected
+Delta Hardware,Hinge,247,2026-04-20,rejected
+Delta Hardware,Steel Bolt,195,2026-05-22,discussed
+Delta Hardware,Hinge,309,2026-06-17,discussed
+Delta Hardware,Steel Bolt,188,2026-07-09,rejected
+Delta Hardware,Hinge,267,2026-08-01,rejected
+Evergreen Textiles,Cotton Cloth,310,2026-01-02,agreed
+Evergreen Textiles,Uniform Shirt,261,2026-01-03,agreed
+Evergreen Textiles,Cotton Cloth,264,2026-02-05,rejected
+Evergreen Textiles,Uniform Shirt,287,2026-03-08,agreed
+Evergreen Textiles,Cotton Cloth,329,2026-03-31,rejected
+Evergreen Textiles,Uniform Shirt,316,2026-04-19,agreed
+Evergreen Textiles,Cotton Cloth,273,2026-05-20,discussed
+Evergreen Textiles,Uniform Shirt,269,2026-06-11,agreed
+Evergreen Textiles,Cotton Cloth,288,2026-07-11,agreed
+Evergreen Textiles,Uniform Shirt,229,2026-07-29,agreed
+Falcon Electricals,LED Bulb,283,2026-01-02,agreed
+Falcon Electricals,Copper Wire,314,2026-01-03,agreed
+Falcon Electricals,LED Bulb,255,2026-02-06,discussed
+Falcon Electricals,Copper Wire,298,2026-03-03,rejected
+Falcon Electricals,LED Bulb,249,2026-03-28,rejected
+Falcon Electricals,Copper Wire,283,2026-04-27,rejected
+Falcon Electricals,LED Bulb,300,2026-05-24,rejected
+Falcon Electricals,Copper Wire,298,2026-06-08,rejected
+Falcon Electricals,LED Bulb,311,2026-07-01,agreed
+Falcon Electricals,Copper Wire,283,2026-08-09,agreed
+Galaxy Printers,Brochure,279,2026-01-02,agreed
+Galaxy Printers,Visiting Card,193,2026-01-03,agreed
+Galaxy Printers,Brochure,246,2026-02-05,rejected
+Galaxy Printers,Visiting Card,212,2026-03-05,agreed
+Galaxy Printers,Brochure,259,2026-04-04,rejected
+Galaxy Printers,Visiting Card,180,2026-04-23,rejected
+Galaxy Printers,Brochure,307,2026-05-18,discussed
+Galaxy Printers,Visiting Card,187,2026-06-15,rejected
+Galaxy Printers,Brochure,307,2026-07-15,discussed
+Galaxy Printers,Visiting Card,233,2026-08-04,discussed
+Horizon Foods,Tea Powder,122,2026-01-02,agreed
+Horizon Foods,Sugar Pack,320,2026-01-03,agreed
+Horizon Foods,Tea Powder,134,2026-02-07,discussed
+Horizon Foods,Sugar Pack,288,2026-02-27,discussed
+Horizon Foods,Tea Powder,104,2026-04-03,rejected
+Horizon Foods,Sugar Pack,282,2026-04-23,discussed
+Horizon Foods,Tea Powder,110,2026-05-19,agreed
+Horizon Foods,Sugar Pack,352,2026-06-17,rejected
+Horizon Foods,Tea Powder,121,2026-07-13,discussed
+Horizon Foods,Sugar Pack,272,2026-08-01,rejected
+Indus Plastics,Storage Bin,331,2026-01-02,agreed
+Indus Plastics,Water Bottle,54,2026-01-03,agreed
+Indus Plastics,Storage Bin,351,2026-02-07,agreed
+Indus Plastics,Water Bottle,49,2026-03-09,agreed
+Indus Plastics,Storage Bin,333,2026-03-23,agreed
+Indus Plastics,Water Bottle,47,2026-04-18,discussed
+Indus Plastics,Storage Bin,366,2026-05-22,agreed
+Indus Plastics,Water Bottle,54,2026-06-20,discussed
+Indus Plastics,Storage Bin,329,2026-07-09,discussed
+Indus Plastics,Water Bottle,44,2026-08-03,discussed
+Jupiter Tools,Drill Bit,184,2026-01-02,agreed
+Jupiter Tools,Safety Glove,269,2026-01-03,agreed
+Jupiter Tools,Drill Bit,171,2026-02-15,discussed
+Jupiter Tools,Safety Glove,256,2026-03-03,discussed
+Jupiter Tools,Drill Bit,202,2026-03-27,rejected
+Jupiter Tools,Safety Glove,256,2026-04-21,rejected
+Jupiter Tools,Drill Bit,156,2026-05-18,discussed
+Jupiter Tools,Safety Glove,256,2026-06-08,discussed
+Jupiter Tools,Drill Bit,162,2026-07-08,agreed
+Jupiter Tools,Safety Glove,229,2026-07-28,discussed

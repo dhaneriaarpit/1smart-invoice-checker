@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+models/
+data/app.db
+data/current_invoices.csv
+private/
+data/big_*.csv
+data/current_invoices.parquet

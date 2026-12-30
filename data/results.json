@@ -1,0 +1,46 @@
+{
+ "test_messages": 450,
+ "accuracy_3_labels": 0.813,
+ "agreed_or_not_model": 0.896,
+ "agreed_or_not_keywords": 0.764,
+ "share_model_is_sure": 0.707,
+ "accuracy_when_sure": 0.978,
+ "invoices": {
+  "Smart Invoice Checker": {
+   "caught": 18,
+   "real": 47,
+   "exact_amount": 18,
+   "false_alarms": 0,
+   "missed": 0,
+   "sent_to_person": 103,
+   "deals_asked": 27
+  },
+  "Smart Invoice Checker + approvals": {
+   "caught": 47,
+   "real": 47,
+   "exact_amount": 47,
+   "false_alarms": 0,
+   "missed": 0,
+   "sent_to_person": 0,
+   "deals_asked": 27
+  },
+  "Keyword search": {
+   "caught": 36,
+   "real": 47,
+   "exact_amount": 17,
+   "false_alarms": 56,
+   "missed": 11,
+   "sent_to_person": 0,
+   "deals_asked": 0
+  },
+  "Latest price": {
+   "caught": 40,
+   "real": 47,
+   "exact_amount": 14,
+   "false_alarms": 66,
+   "missed": 7,
+   "sent_to_person": 0,
+   "deals_asked": 0
+  }
+ }
+}

@@ -1,0 +1,201 @@
+invoice_no,vendor,item,invoice_date,quantity,unit_price,amount
+INV-1163,Indus Plastics,Storage Bin,2026-01-06,690,331,228390
+INV-1051,Coastal Chemicals,Hand Wash,2026-01-07,670,101,67670
+INV-1164,Indus Plastics,Storage Bin,2026-01-07,410,331,135710
+INV-1125,Galaxy Printers,Brochure,2026-01-09,330,301,99330
+INV-1084,Evergreen Textiles,Uniform Shirt,2026-01-10,530,282,149460
+INV-1019,Apex Packaging,Bubble Wrap,2026-01-11,330,231,76230
+INV-1027,Bright Stationers,Marker Pen,2026-01-12,740,375,277500
+INV-1097,Evergreen Textiles,Uniform Shirt,2026-01-13,60,261,15660
+INV-1073,Delta Hardware,Hinge,2026-01-14,430,281,120830
+INV-1183,Jupiter Tools,Safety Glove,2026-01-17,350,280,98000
+INV-1178,Indus Plastics,Water Bottle,2026-01-21,630,54,34020
+INV-1106,Falcon Electricals,Copper Wire,2026-01-22,560,314,175840
+INV-1157,Horizon Foods,Sugar Pack,2026-01-22,230,320,73600
+INV-1080,Delta Hardware,Hinge,2026-01-24,600,303,181800
+INV-1195,Jupiter Tools,Drill Bit,2026-01-28,650,184,119600
+INV-1053,Coastal Chemicals,Hand Wash,2026-01-30,580,101,58580
+INV-1152,Horizon Foods,Tea Powder,2026-01-30,660,122,80520
+INV-1041,Coastal Chemicals,Floor Cleaner,2026-01-31,290,116,33640
+INV-1136,Galaxy Printers,Visiting Card,2026-01-31,540,193,104220
+INV-1173,Indus Plastics,Storage Bin,2026-01-31,790,331,261490
+INV-1057,Coastal Chemicals,Hand Wash,2026-02-01,280,101,28280
+INV-1194,Jupiter Tools,Safety Glove,2026-02-02,520,269,139880
+INV-1050,Coastal Chemicals,Hand Wash,2026-02-03,250,101,25250
+INV-1102,Falcon Electricals,Copper Wire,2026-02-05,670,314,210380
+INV-1108,Falcon Electricals,LED Bulb,2026-02-05,390,283,110370
+INV-1130,Galaxy Printers,Brochure,2026-02-05,320,279,89280
+INV-1090,Evergreen Textiles,Cotton Cloth,2026-02-07,190,310,58900
+INV-1189,Jupiter Tools,Safety Glove,2026-02-07,300,269,80700
+INV-1196,Jupiter Tools,Drill Bit,2026-02-07,60,184,11040
+INV-1062,Delta Hardware,Hinge,2026-02-09,110,281,30910
+INV-1070,Delta Hardware,Steel Bolt,2026-02-10,560,191,106960
+INV-1089,Evergreen Textiles,Cotton Cloth,2026-02-11,240,310,74400
+INV-1112,Falcon Electricals,LED Bulb,2026-02-11,300,283,84900
+INV-1033,Bright Stationers,Marker Pen,2026-02-12,350,347,121450
+INV-1099,Evergreen Textiles,Cotton Cloth,2026-02-15,300,335,100500
+INV-1093,Evergreen Textiles,Uniform Shirt,2026-02-19,250,271,67750
+INV-1008,Apex Packaging,Bubble Wrap,2026-02-20,530,231,122430
+INV-1167,Indus Plastics,Water Bottle,2026-02-21,460,54,24840
+INV-1191,Jupiter Tools,Drill Bit,2026-02-21,230,184,42320
+INV-1198,Jupiter Tools,Safety Glove,2026-02-22,320,280,89600
+INV-1082,Evergreen Textiles,Uniform Shirt,2026-02-23,660,271,178860
+INV-1177,Indus Plastics,Water Bottle,2026-02-23,70,54,3780
+INV-1113,Falcon Electricals,LED Bulb,2026-02-25,470,283,133010
+INV-1022,Bright Stationers,Marker Pen,2026-02-28,440,312,137280
+INV-1101,Falcon Electricals,Copper Wire,2026-03-01,350,314,109900
+INV-1135,Galaxy Printers,Brochure,2026-03-02,50,279,13950
+INV-1126,Galaxy Printers,Visiting Card,2026-03-03,360,193,69480
+INV-1040,Bright Stationers,Marker Pen,2026-03-04,300,312,93600
+INV-1141,Horizon Foods,Sugar Pack,2026-03-04,70,320,22400
+INV-1143,Horizon Foods,Sugar Pack,2026-03-04,300,320,96000
+INV-1005,Apex Packaging,Bubble Wrap,2026-03-07,700,231,161700
+INV-1121,Galaxy Printers,Visiting Card,2026-03-08,650,212,137800
+INV-1045,Coastal Chemicals,Floor Cleaner,2026-03-11,780,116,90480
+INV-1123,Galaxy Printers,Visiting Card,2026-03-11,440,212,93280
+INV-1088,Evergreen Textiles,Cotton Cloth,2026-03-17,430,310,133300
+INV-1139,Galaxy Printers,Brochure,2026-03-17,80,279,22320
+INV-1119,Falcon Electricals,LED Bulb,2026-03-18,390,306,119340
+INV-1074,Delta Hardware,Hinge,2026-03-19,100,281,28100
+INV-1172,Indus Plastics,Water Bottle,2026-03-21,770,54,41580
+INV-1145,Horizon Foods,Tea Powder,2026-03-22,630,127,80010
+INV-1042,Coastal Chemicals,Hand Wash,2026-03-23,760,107,81320
+INV-1001,Apex Packaging,Bubble Wrap,2026-03-24,420,231,97020
+INV-1010,Apex Packaging,Bubble Wrap,2026-03-28,150,231,34650
+INV-1058,Coastal Chemicals,Floor Cleaner,2026-03-29,230,125,28750
+INV-1068,Delta Hardware,Steel Bolt,2026-03-29,600,177,106200
+INV-1025,Bright Stationers,Marker Pen,2026-03-31,350,312,109200
+INV-1069,Delta Hardware,Hinge,2026-04-01,340,303,103020
+INV-1103,Falcon Electricals,Copper Wire,2026-04-02,250,314,78500
+INV-1176,Indus Plastics,Storage Bin,2026-04-02,320,351,112320
+INV-1104,Falcon Electricals,Copper Wire,2026-04-03,640,314,200960
+INV-1009,Apex Packaging,Bubble Wrap,2026-04-06,550,231,127050
+INV-1085,Evergreen Textiles,Cotton Cloth,2026-04-06,410,310,127100
+INV-1117,Falcon Electricals,LED Bulb,2026-04-11,300,294,88200
+INV-1006,Apex Packaging,Carton Box,2026-04-12,170,419,71230
+INV-1037,Bright Stationers,Marker Pen,2026-04-12,640,312,199680
+INV-1016,Apex Packaging,Carton Box,2026-04-14,550,419,230450
+INV-1182,Jupiter Tools,Drill Bit,2026-04-15,490,184,90160
+INV-1007,Apex Packaging,Carton Box,2026-04-17,750,436,327000
+INV-1111,Falcon Electricals,LED Bulb,2026-04-17,670,283,189610
+INV-1014,Apex Packaging,Carton Box,2026-04-18,700,419,293300
+INV-1134,Galaxy Printers,Brochure,2026-04-18,570,279,159030
+INV-1098,Evergreen Textiles,Cotton Cloth,2026-04-20,780,335,261300
+INV-1017,Apex Packaging,Bubble Wrap,2026-04-21,300,240,72000
+INV-1147,Horizon Foods,Tea Powder,2026-04-21,750,132,99000
+INV-1146,Horizon Foods,Sugar Pack,2026-04-22,740,320,236800
+INV-1100,Evergreen Textiles,Cotton Cloth,2026-04-23,160,310,49600
+INV-1122,Galaxy Printers,Visiting Card,2026-04-23,370,220,81400
+INV-1149,Horizon Foods,Sugar Pack,2026-04-26,320,320,102400
+INV-1086,Evergreen Textiles,Cotton Cloth,2026-04-27,400,310,124000
+INV-1061,Delta Hardware,Hinge,2026-04-28,160,281,44960
+INV-1065,Delta Hardware,Steel Bolt,2026-04-28,730,191,139430
+INV-1079,Delta Hardware,Hinge,2026-05-01,210,281,59010
+INV-1023,Bright Stationers,Copier Paper,2026-05-03,640,222,142080
+INV-1140,Galaxy Printers,Visiting Card,2026-05-03,350,212,74200
+INV-1155,Horizon Foods,Tea Powder,2026-05-05,80,122,9760
+INV-1029,Bright Stationers,Marker Pen,2026-05-07,390,343,133770
+INV-1035,Bright Stationers,Marker Pen,2026-05-08,230,343,78890
+INV-1083,Evergreen Textiles,Uniform Shirt,2026-05-08,160,316,50560
+INV-1159,Horizon Foods,Sugar Pack,2026-05-08,200,320,64000
+INV-1197,Jupiter Tools,Safety Glove,2026-05-08,60,280,16800
+INV-1046,Coastal Chemicals,Hand Wash,2026-05-12,440,107,47080
+INV-1052,Coastal Chemicals,Hand Wash,2026-05-12,570,111,63270
+INV-1095,Evergreen Textiles,Cotton Cloth,2026-05-13,490,335,164150
+INV-1011,Apex Packaging,Bubble Wrap,2026-05-14,520,203,105560
+INV-1056,Coastal Chemicals,Hand Wash,2026-05-14,690,107,73830
+INV-1047,Coastal Chemicals,Hand Wash,2026-05-17,400,107,42800
+INV-1072,Delta Hardware,Steel Bolt,2026-05-17,740,177,130980
+INV-1120,Falcon Electricals,Copper Wire,2026-05-19,620,314,194680
+INV-1153,Horizon Foods,Sugar Pack,2026-05-23,790,320,252800
+INV-1171,Indus Plastics,Storage Bin,2026-05-23,170,366,62220
+INV-1193,Jupiter Tools,Safety Glove,2026-05-23,740,269,199060
+INV-1118,Falcon Electricals,LED Bulb,2026-05-24,560,283,158480
+INV-1150,Horizon Foods,Sugar Pack,2026-05-24,190,320,60800
+INV-1107,Falcon Electricals,LED Bulb,2026-05-25,600,294,176400
+INV-1142,Horizon Foods,Tea Powder,2026-05-26,50,122,6100
+INV-1110,Falcon Electricals,Copper Wire,2026-05-27,120,314,37680
+INV-1162,Indus Plastics,Storage Bin,2026-05-28,140,395,55300
+INV-1158,Horizon Foods,Tea Powder,2026-05-29,90,110,9900
+INV-1075,Delta Hardware,Steel Bolt,2026-05-30,700,184,128800
+INV-1114,Falcon Electricals,LED Bulb,2026-05-30,690,283,195270
+INV-1020,Apex Packaging,Carton Box,2026-05-31,130,419,54470
+INV-1169,Indus Plastics,Water Bottle,2026-06-01,240,54,12960
+INV-1131,Galaxy Printers,Visiting Card,2026-06-03,790,212,167480
+INV-1044,Coastal Chemicals,Floor Cleaner,2026-06-05,600,116,69600
+INV-1064,Delta Hardware,Steel Bolt,2026-06-05,270,177,47790
+INV-1026,Bright Stationers,Marker Pen,2026-06-07,200,347,69400
+INV-1200,Jupiter Tools,Safety Glove,2026-06-07,660,269,177540
+INV-1188,Jupiter Tools,Safety Glove,2026-06-08,70,291,20370
+INV-1129,Galaxy Printers,Brochure,2026-06-09,750,290,217500
+INV-1031,Bright Stationers,Copier Paper,2026-06-10,510,222,113220
+INV-1128,Galaxy Printers,Visiting Card,2026-06-10,500,212,106000
+INV-1018,Apex Packaging,Carton Box,2026-06-11,120,419,50280
+INV-1059,Coastal Chemicals,Floor Cleaner,2026-06-11,430,116,49880
+INV-1077,Delta Hardware,Hinge,2026-06-11,260,281,73060
+INV-1174,Indus Plastics,Storage Bin,2026-06-11,600,366,219600
+INV-1199,Jupiter Tools,Safety Glove,2026-06-12,200,269,53800
+INV-1092,Evergreen Textiles,Uniform Shirt,2026-06-13,220,269,59180
+INV-1156,Horizon Foods,Sugar Pack,2026-06-13,770,320,246400
+INV-1003,Apex Packaging,Carton Box,2026-06-14,570,419,238830
+INV-1096,Evergreen Textiles,Uniform Shirt,2026-06-14,50,269,13450
+INV-1032,Bright Stationers,Marker Pen,2026-06-18,760,347,263720
+INV-1054,Coastal Chemicals,Hand Wash,2026-06-18,250,107,26750
+INV-1190,Jupiter Tools,Drill Bit,2026-06-18,640,191,122240
+INV-1036,Bright Stationers,Marker Pen,2026-06-19,680,347,235960
+INV-1133,Galaxy Printers,Visiting Card,2026-06-20,600,212,127200
+INV-1060,Coastal Chemicals,Hand Wash,2026-06-22,550,107,58850
+INV-1021,Bright Stationers,Marker Pen,2026-06-23,330,343,113190
+INV-1181,Jupiter Tools,Drill Bit,2026-06-23,440,184,80960
+INV-1105,Falcon Electricals,Copper Wire,2026-06-24,680,339,230520
+INV-1124,Galaxy Printers,Visiting Card,2026-06-25,470,212,99640
+INV-1002,Apex Packaging,Bubble Wrap,2026-06-27,210,203,42630
+INV-1049,Coastal Chemicals,Hand Wash,2026-06-28,410,107,43870
+INV-1160,Horizon Foods,Tea Powder,2026-06-29,370,110,40700
+INV-1184,Jupiter Tools,Safety Glove,2026-06-29,410,269,110290
+INV-1192,Jupiter Tools,Safety Glove,2026-06-29,520,269,139880
+INV-1066,Delta Hardware,Hinge,2026-07-01,420,292,122640
+INV-1186,Jupiter Tools,Safety Glove,2026-07-01,500,291,145500
+INV-1116,Falcon Electricals,LED Bulb,2026-07-02,690,311,214590
+INV-1087,Evergreen Textiles,Cotton Cloth,2026-07-04,620,335,207700
+INV-1028,Bright Stationers,Marker Pen,2026-07-07,220,343,75460
+INV-1034,Bright Stationers,Marker Pen,2026-07-09,680,343,233240
+INV-1154,Horizon Foods,Tea Powder,2026-07-09,720,110,79200
+INV-1137,Galaxy Printers,Brochure,2026-07-11,340,279,94860
+INV-1081,Evergreen Textiles,Uniform Shirt,2026-07-14,420,269,112980
+INV-1030,Bright Stationers,Copier Paper,2026-07-15,180,222,39960
+INV-1148,Horizon Foods,Sugar Pack,2026-07-16,480,320,153600
+INV-1161,Indus Plastics,Water Bottle,2026-07-17,40,54,2160
+INV-1024,Bright Stationers,Copier Paper,2026-07-18,390,222,86580
+INV-1180,Indus Plastics,Water Bottle,2026-07-18,270,49,13230
+INV-1004,Apex Packaging,Bubble Wrap,2026-07-20,730,231,168630
+INV-1015,Apex Packaging,Bubble Wrap,2026-07-20,240,203,48720
+INV-1091,Evergreen Textiles,Uniform Shirt,2026-07-20,390,287,111930
+INV-1078,Delta Hardware,Steel Bolt,2026-07-21,370,177,65490
+INV-1067,Delta Hardware,Hinge,2026-07-22,290,281,81490
+INV-1063,Delta Hardware,Hinge,2026-07-23,210,281,59010
+INV-1055,Coastal Chemicals,Floor Cleaner,2026-07-24,290,121,35090
+INV-1127,Galaxy Printers,Brochure,2026-07-24,640,279,178560
+INV-1175,Indus Plastics,Water Bottle,2026-07-25,160,49,7840
+INV-1076,Delta Hardware,Steel Bolt,2026-07-29,130,177,23010
+INV-1115,Falcon Electricals,LED Bulb,2026-07-29,710,311,220810
+INV-1165,Indus Plastics,Storage Bin,2026-07-29,740,366,270840
+INV-1071,Delta Hardware,Hinge,2026-07-31,80,281,22480
+INV-1132,Galaxy Printers,Visiting Card,2026-08-02,70,212,14840
+INV-1170,Indus Plastics,Storage Bin,2026-08-02,50,366,18300
+INV-1138,Galaxy Printers,Visiting Card,2026-08-03,470,212,99640
+INV-1013,Apex Packaging,Bubble Wrap,2026-08-05,220,203,44660
+INV-1187,Jupiter Tools,Safety Glove,2026-08-09,640,269,172160
+INV-1179,Indus Plastics,Storage Bin,2026-08-11,430,366,157380
+INV-1012,Apex Packaging,Carton Box,2026-08-13,610,419,255590
+INV-1166,Indus Plastics,Water Bottle,2026-08-13,260,54,14040
+INV-1043,Coastal Chemicals,Hand Wash,2026-08-14,580,107,62060
+INV-1151,Horizon Foods,Sugar Pack,2026-08-14,330,320,105600
+INV-1038,Bright Stationers,Copier Paper,2026-08-16,240,222,53280
+INV-1048,Coastal Chemicals,Hand Wash,2026-08-16,450,107,48150
+INV-1109,Falcon Electricals,LED Bulb,2026-08-17,590,311,183490
+INV-1168,Indus Plastics,Storage Bin,2026-08-17,210,366,76860
+INV-1144,Horizon Foods,Tea Powder,2026-08-18,200,122,24400
+INV-1185,Jupiter Tools,Drill Bit,2026-08-18,360,162,58320
+INV-1094,Evergreen Textiles,Uniform Shirt,2026-08-19,220,229,50380
+INV-1039,Bright Stationers,Marker Pen,2026-08-23,100,319,31900

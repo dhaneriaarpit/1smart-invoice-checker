@@ -1,0 +1,14 @@
+[server]
+maxUploadSize = 200
+[browser]
+gatherUsageStats = false
+[client]
+toolbarMode = "minimal"
+[theme]
+base = "light"
+primaryColor = "#0B7A75"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF3FB"
+textColor = "#1B2350"
+borderColor = "#D5DDF0"
+baseRadius = "0.7rem"
