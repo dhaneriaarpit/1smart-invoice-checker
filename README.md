@@ -1,5 +1,7 @@
 # Smart Invoice Checker
 
+https://arpit-invoice-checker.streamlit.app
+
 Checks every invoice against the price both sides actually agreed to in chat.
 
 Prices often change in a WhatsApp conversation, but the next invoice still uses the old rate. This app reads the conversation, works out which price was agreed and from which date, and shows any overcharge with the message that proves it.
